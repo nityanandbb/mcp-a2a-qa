@@ -1,0 +1,31 @@
+{
+  "name": "mcp-a2a-qa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "packages/agents/*"
+  ],
+  "scripts": {
+    "build:common": "npm run -w @qa/common build",
+    "dev:orchestrator": "npm run -w @qa/orchestrator dev",
+    "dev:ui": "npm run -w @qa/ui-agent dev",
+    "dev": "npm run build:common && concurrently -n orch,ui \"npm run dev:orchestrator\" \"npm run dev:ui\"",
+    "dev:nats": "nats-server -p 4222 -m 8222",
+    "dev:all": "npm run build:common && concurrently -n nats,orch,ui \"npm run dev:nats\" \"npm run dev:orchestrator\" \"npm run dev:ui\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nats": "^2.29.3"
+  }
+}

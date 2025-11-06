@@ -1,0 +1,22 @@
+# Repo Skeleton
+mcp-a2a-qa/
+  package.json
+  tsconfig.base.json
+  .gitignore
+  packages/
+    common/
+      src/index.ts
+      contracts/task.v1.json
+      tsconfig.json
+      package.json
+    orchestrator/
+      src/index.ts
+      src/nats.ts
+      tsconfig.json
+      package.json
+    agents/
+      ui-agent/
+        src/index.ts
+        src/nats.ts
+        tsconfig.json
+        package.json

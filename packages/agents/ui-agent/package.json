@@ -1,0 +1,17 @@
+{
+  "name": "@qa/ui-agent",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@qa/common": "file:../../common",
+    "nats": "^2.27.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.7.4"
+  }
+}

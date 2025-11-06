@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.qa.local/task.v1.json",
+  "title": "TaskV1",
+  "type": "object",
+  "required": ["runId", "tool", "payload"],
+  "properties": {
+    "runId": { "type": "string", "pattern": "^run_[0-9]{14}_[a-z0-9]{6}$" },
+    "tool": { "enum": ["cypress", "playwright", "k6", "zap", "lighthouse"] },
+    "payload": { "type": "object", "additionalProperties": true }
+  }
+}

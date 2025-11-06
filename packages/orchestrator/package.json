@@ -1,0 +1,19 @@
+{
+  "name": "@qa/orchestrator",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@qa/common": "file:../../common",
+    "express": "^4.19.2",
+    "nats": "^2.27.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.7.4"
+  }
+}
